@@ -20,7 +20,7 @@ mongodb = "5.15.0"
 postgres = "42.7.14"
 reflections = "0.10.2"
 serialization = "1.13.0"
-ktlint = "14.2.0"
+ktlint = "15.0.1"
 javaV = "21"
 binary-compatibility-validator = "0.18.2"
 
